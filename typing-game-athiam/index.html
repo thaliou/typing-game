@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>typing-game2.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Jeu de Saisie Rapide</h1>
+        <div class="stats">
+            <div class="score">
+                <span>Score</span>
+                <span id="spanScore">...</span>
+            </div>
+            <div class="temps">
+                <span>Temps</span>
+                <span id="spanTemps">...</span>
+            </div>
+            <div class="mot-par-minute">
+                <span>MPM</span>
+                <span id="spanVitesse">...</span>
+            </div>
+            <div class="precision">
+                <span>Precision</span>
+                <span id="spanPrecision">...</span>
+            </div>
+        </div>
+        <div class="barre-temps">
+            <div class="remplissage" id="remplissage"></div>
+        </div>
+
+        <div class="screen">
+            Cliquez sur "Commencer" pour jouer !
+        </div>
+        <div class="inputField">
+            <input type="text" id="champMot" autocomplete="off" placeholder="Tapez le mot ici...">
+        </div>
+        <div class="group-button">
+            <button class="commencer" id="commencer">Commencer</button>
+            <button class="recommencer" id="recommencer">Recommencer</button>
+        </div>   
+        <div class="resultatsFinaux" id="resultatsFinaux">
+            <p>...</p>
+            <p>...</p>
+        </div>     
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
